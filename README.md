@@ -21,11 +21,13 @@ Me encargo también de la arquitectura, el diseño de interfaces y datos, las pr
 
 **Piloto desplegado.** La tienda y la operación necesitan compartir el pedido sin volver a capturarlo. El piloto reúne catálogo, carrito y pagos con una vista operativa para caja, cocina e inventario. Usa JavaScript, Node.js y Stripe, con pruebas automatizadas en GitHub Actions.
 
-[Demo del piloto](https://www.youtube.com/watch?v=xh2YGcZopc8) · [Documentación técnica](https://github.com/risejoaquin/stable-ecomerce/tree/main/garden-waffle)
+[Demo del piloto](https://www.youtube.com/watch?v=xh2YGcZopc8) · [Release y evidencia técnica](https://github.com/risejoaquin/stable-ecomerce/releases/tag/v1.0.0)
 
 ### SolidPOS · Punto de venta de escritorio
 
 **En desarrollo.** Está diseñado para que la caja pueda registrar ventas aun cuando se interrumpe la conexión. La solución combina una aplicación Windows con almacenamiento local y una API que conecta la operación con un panel web. El desarrollo usa C#/.NET y WPF, ASP.NET Core, SQLite, PostgreSQL y React.
+
+[Caso técnico y diagrama de arquitectura](https://github.com/solidbitguccifer-afk/solidpos-showcase)
 
 ## Stack en proyectos
 
